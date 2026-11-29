@@ -1,6 +1,6 @@
 {
-  "run_id": "20261129T145207Z",
-  "collected_at": "2026-11-29T14:53:08+00:00",
+  "run_id": "20261129T233552Z",
+  "collected_at": "2026-11-29T23:36:53+00:00",
   "signal_id": "federal_reserve_stress_test_watch",
   "domain": "banking_cre",
   "source_name": "Federal Reserve stress test page watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 8,
-  "source_digest": "0ad6b67fae6683610f1c1e3763aa19662cff19f5107dd000603ac580e0c359ac",
+  "source_digest": "2972f2f92fc20f9196f8d6bb7f7c367cea275b56fc806ce1441ac36df78c8385",
   "evidence_excerpt": "nd Communications Overview Supervision & Regulation Supervision Community Banks Regional Banks and Foreign Banks with U.S. Assets Large Banks and Large Foreign Banks Global Systemically Important Banks Financial Market Utilities Consumer Compliance Resources f",
   "negative_space": false,
   "error": null
