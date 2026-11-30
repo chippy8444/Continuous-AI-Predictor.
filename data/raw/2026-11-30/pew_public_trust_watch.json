@@ -1,6 +1,6 @@
 {
-  "run_id": "20261130T053840Z",
-  "collected_at": "2026-11-30T05:40:26+00:00",
+  "run_id": "20261130T175948Z",
+  "collected_at": "2026-11-30T18:02:08+00:00",
   "signal_id": "pew_public_trust_watch",
   "domain": "institutional_trust",
   "source_name": "Pew public trust in government watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 80,
-  "source_digest": "61e03edcc8b4095a96e3613cc07b664ab446ad26025849b785adf2d93b657349",
+  "source_digest": "456f4fa5c5aadb7918fbfb841476af23325c490fb4e84adb7d958b612f1b7b26",
   "evidence_excerpt": "Public Trust in Government: 1958-2025 | Pew Research Center Numbers, Facts and Trends Shaping Your World Newsletters Press My Account Donate Contacted By Us? Read our research on: ",
   "negative_space": false,
   "error": null
