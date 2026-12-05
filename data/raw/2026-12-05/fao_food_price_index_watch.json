@@ -1,6 +1,6 @@
 {
-  "run_id": "20261205T150009Z",
-  "collected_at": "2026-12-05T15:01:12+00:00",
+  "run_id": "20261205T234143Z",
+  "collected_at": "2026-12-05T23:42:45+00:00",
   "signal_id": "fao_food_price_index_watch",
   "domain": "food",
   "source_name": "FAO Food Price Index watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 40,
-  "source_digest": "ec5c78ddf379fe81bb5c218ba541b269646649f5ac0c08e0018c16a3863e7c1a",
+  "source_digest": "2e0536bd7a40e23b78b069be2cc1fc3c7d166024763a0310701cf0e48c7fc430",
   "evidence_excerpt": "FAO Food Price Index | Food and Agriculture Organization of the United Nations Discover About FAO News Multimedia Main topics Statistics Members Publications English \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Fran\u00e7ai",
   "negative_space": false,
   "error": null
