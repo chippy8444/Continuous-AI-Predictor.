@@ -1,8 +1,8 @@
 {
-  "run_id": "20261206T234836Z",
-  "generated_at": "2026-12-06T23:50:47+00:00",
+  "run_id": "20261207T054048Z",
+  "generated_at": "2026-12-07T05:43:37+00:00",
   "global_state": "critical",
-  "global_severity": 85,
+  "global_severity": 90,
   "source_count": 15,
   "ok_count": 7,
   "negative_space_count": 8,
@@ -32,23 +32,21 @@
     {
       "domain": "water",
       "sources": 3,
-      "ok": 2,
-      "negative_space": 1,
-      "max_severity": 85,
+      "ok": 3,
+      "negative_space": 0,
+      "max_severity": 90,
       "states": {
-        "critical": 2,
-        "negative_space": 1
+        "critical": 3
       }
     },
     {
       "domain": "critical_minerals",
       "sources": 2,
-      "ok": 1,
-      "negative_space": 1,
+      "ok": 0,
+      "negative_space": 2,
       "max_severity": 25,
       "states": {
-        "monitor": 1,
-        "negative_space": 1
+        "negative_space": 2
       }
     },
     {
@@ -90,8 +88,8 @@
   ],
   "latest_observations": [
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:06+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:41:18+00:00",
       "signal_id": "fred_financial_stress_stlfsi4",
       "domain": "banking_cre",
       "source_name": "FRED St. Louis Fed Financial Stress Index",
@@ -114,8 +112,8 @@
       "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:37+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:41:49+00:00",
       "signal_id": "fred_cre_delinquency_all_banks",
       "domain": "banking_cre",
       "source_name": "FRED commercial real estate delinquency rate",
@@ -138,8 +136,8 @@
       "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:37+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:41:50+00:00",
       "signal_id": "federal_reserve_stress_test_watch",
       "domain": "banking_cre",
       "source_name": "Federal Reserve stress test page watch",
@@ -156,14 +154,14 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 8,
-      "source_digest": "c23f1f5e26cb0bdf564dc9cb61f6e4ce1003c991794eaee1d426301a8c33b3a8",
+      "source_digest": "0e124636ad2944b90824f4da860462af2921d4cc4c2ebd39c746e37b92a20adc",
       "evidence_excerpt": "nd Communications Overview Supervision & Regulation Supervision Community Banks Regional Banks and Foreign Banks with U.S. Assets Large Banks and Large Foreign Banks Global Systemically Important Banks Financial Market Utilities Consumer Compliance Resources f",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:38+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:41:51+00:00",
       "signal_id": "fao_food_price_index_watch",
       "domain": "food",
       "source_name": "FAO Food Price Index watch",
@@ -180,14 +178,14 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 40,
-      "source_digest": "87bb26cdc0e52154a84dde04b56365fb11cdb36dbe0f04f179bbff2311cb2a81",
+      "source_digest": "03357276652a485d272d0033f58e65f2cdee79462bd478bd238e5cf13bdf65cc",
       "evidence_excerpt": "FAO Food Price Index | Food and Agriculture Organization of the United Nations Discover About FAO News Multimedia Main topics Statistics Members Publications English \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Fran\u00e7ai",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:39+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:41:52+00:00",
       "signal_id": "world_bank_commodities_food_watch",
       "domain": "food",
       "source_name": "World Bank commodity food market watch",
@@ -204,14 +202,14 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 39,
-      "source_digest": "721ca78907bbcb654b8a8991c5ea8fe7e974601b38f4f381ed874071c6a2342c",
+      "source_digest": "9bad21cb6603711bca01b86d27e355e986494880150f62772f677aff51bdf7fa",
       "evidence_excerpt": "al (-3.9%). The non-energy index declined 3.9%, with beverages retreating 5.5%, food prices easing 2.8%, and raw materials edging down 1.3%. Fertilizer prices fell 5.6%. Metal prices declined 5.3%, and precious metals dropped 8.6%. Next update: January 5, 2027",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:47+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:42:03+00:00",
       "signal_id": "gdelt_food_shortage_watch",
       "domain": "food",
       "source_name": "GDELT food shortage / food inflation volume",
@@ -234,8 +232,8 @@
       "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22food+shortage%22+OR+%22food+crisis%22+OR+%22food+price+inflation%22+OR+%22fertilizer+shortage%22%29&mode=timelinevolinfo&format=json&timespan=7d"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:48+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:42:04+00:00",
       "signal_id": "us_drought_monitor_data_watch",
       "domain": "water",
       "source_name": "U.S. Drought Monitor data download watch",
@@ -252,14 +250,14 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 36,
-      "source_digest": "b43c8425b5f8bb63cfdaa573f9686232961e10485798a57d2e58cf8cf92191f6",
+      "source_digest": "32ec91533a3021ddae2dcd445cd1603f2424fbe3d86f30d286a629e6b5d1f0f7",
       "evidence_excerpt": "Data Download | U.S. Drought Monitor --> Due to technical difficulties, some maps in PNG format did not render correctly. These maps are being reprocessed and will be updated later today. We apologize ",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:49+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:42:05+00:00",
       "signal_id": "nasa_grace_groundwater_watch",
       "domain": "water",
       "source_name": "NASA GRACE groundwater watch",
@@ -276,24 +274,48 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 40,
-      "source_digest": "00a81850cb3d28a50ce91e8cc2f2829e26a263f4f67a6070838cec31f3ba7507",
+      "source_digest": "ded6273521cb682261f7058920118cec3a7afdc35ecdf6d5c24e32b9ff57b06a",
       "evidence_excerpt": ": GRACE and GRACE-FO are used by California's Department of Water Resources for Groundwater Management Information GRACE and GRACE-FO observations are now addressing the crucial need for sustainable groundwater management practices to ensure water resiliency a",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:57+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:42:20+00:00",
       "signal_id": "gdelt_water_shortage_watch",
       "domain": "water",
       "source_name": "GDELT water shortage / rationing volume",
       "source_type": "gdelt_timeline",
-      "source_url": "(\"water shortage\" OR \"water rationing\" OR \"aquifer depletion\" OR \"reservoir levels\")",
+      "source_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22water+shortage%22+OR+%22water+rationing%22+OR+%22aquifer+depletion%22+OR+%22reservoir+levels%22%29&mode=timelinevolinfo&format=json&timespan=7d",
+      "status": "ok",
+      "value": 11041.0,
+      "value_text": null,
+      "value_date": "",
+      "unit": "gdelt_timeline_volume",
+      "severity": 90,
+      "state": "critical",
+      "confidence": 0.75,
+      "trend": null,
+      "trend_window": null,
+      "keyword_hits": null,
+      "source_digest": "331ca7c01ef760f277ee5ee294e601a66d5cf1ceb87431ea7553bda23bb6ee0e",
+      "evidence_excerpt": "GDELT query=(\"water shortage\" OR \"water rationing\" OR \"aquifer depletion\" OR \"reservoir levels\") timespan=7d",
+      "negative_space": false,
+      "error": null
+    },
+    {
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:42:51+00:00",
+      "signal_id": "usgs_mineral_commodity_summaries_watch",
+      "domain": "critical_minerals",
+      "source_name": "USGS mineral commodity summaries watch",
+      "source_type": "text_watch",
+      "source_url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
       "status": "error",
       "value": null,
       "value_text": null,
       "value_date": null,
-      "unit": "gdelt_timeline_volume",
+      "unit": null,
       "severity": 25,
       "state": "negative_space",
       "confidence": 0.05,
@@ -303,35 +325,11 @@
       "source_digest": null,
       "evidence_excerpt": "Source unavailable/unparsable; recorded as negative space.",
       "negative_space": true,
-      "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22water+shortage%22+OR+%22water+rationing%22+OR+%22aquifer+depletion%22+OR+%22reservoir+levels%22%29&mode=timelinevolinfo&format=json&timespan=7d"
+      "error": "HTTPSConnectionPool(host='www.usgs.gov', port=443): Read timed out. (read timeout=30)"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:49:59+00:00",
-      "signal_id": "usgs_mineral_commodity_summaries_watch",
-      "domain": "critical_minerals",
-      "source_name": "USGS mineral commodity summaries watch",
-      "source_type": "text_watch",
-      "source_url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
-      "status": "ok",
-      "value": null,
-      "value_text": "0 keyword hits",
-      "value_date": null,
-      "unit": "keyword_hits",
-      "severity": 5,
-      "state": "monitor",
-      "confidence": 0.5,
-      "trend": null,
-      "trend_window": null,
-      "keyword_hits": 0,
-      "source_digest": "d1ad3e7cab5c36b3c71621e46f337c92d0a4152f3f27f0c805acefc094c2e5b8",
-      "evidence_excerpt": "Mineral Commodity Summaries | U.S. Geological Survey Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in th",
-      "negative_space": false,
-      "error": null
-    },
-    {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:50:10+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:43:01+00:00",
       "signal_id": "gdelt_copper_lithium_shortage_watch",
       "domain": "critical_minerals",
       "source_name": "GDELT copper / lithium shortage volume",
@@ -354,8 +352,8 @@
       "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22copper+shortage%22+OR+%22lithium+deficit%22+OR+%22critical+minerals+shortage%22+OR+%22battery+minerals+shortage%22%29&mode=timelinevolinfo&format=json&timespan=7d"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:50:11+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:43:02+00:00",
       "signal_id": "pew_public_trust_watch",
       "domain": "institutional_trust",
       "source_name": "Pew public trust in government watch",
@@ -372,14 +370,14 @@
       "trend": null,
       "trend_window": null,
       "keyword_hits": 80,
-      "source_digest": "21d273c4b9dc31be595544e058ede3d9891c44d595fdd13cfd6fc72e8563f9ef",
+      "source_digest": "1ad1773277e13e4929e4881f86fa9661f460d6969a20314ef56d82310dd156db",
       "evidence_excerpt": "Public Trust in Government: 1958-2025 | Pew Research Center Numbers, Facts and Trends Shaping Your World Newsletters Press My Account Donate Contacted By Us? Read our research on: ",
       "negative_space": false,
       "error": null
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:50:23+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:43:14+00:00",
       "signal_id": "gdelt_polarization_legitimacy_watch",
       "domain": "institutional_trust",
       "source_name": "GDELT polarization / legitimacy stress volume",
@@ -402,8 +400,8 @@
       "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22political+polarization%22+OR+%22institutional+trust%22+OR+%22government+legitimacy%22+OR+%22elected+officials%22%29&mode=timelinevolinfo&format=json&timespan=7d"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:50:35+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:43:25+00:00",
       "signal_id": "gdelt_supply_chain_disruption_watch",
       "domain": "supply_chain",
       "source_name": "GDELT supply chain disruption volume",
@@ -426,8 +424,8 @@
       "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22supply+chain+disruption%22+OR+%22port+congestion%22+OR+%22shipping+disruption%22+OR+%22trade+bottleneck%22%29&mode=timelinevolinfo&format=json&timespan=7d"
     },
     {
-      "run_id": "20261206T234836Z",
-      "collected_at": "2026-12-06T23:50:46+00:00",
+      "run_id": "20261207T054048Z",
+      "collected_at": "2026-12-07T05:43:37+00:00",
       "signal_id": "gdelt_civil_unrest_watch",
       "domain": "civil_unrest",
       "source_name": "GDELT protest / riot / unrest volume",
