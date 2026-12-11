@@ -1,4 +1,4 @@
-# RA Signal Agent Report — 2026-12-10
+# RA Signal Agent Report — 2026-12-11
 
 **Global state:** `critical`  
 **Global severity:** 85/100
