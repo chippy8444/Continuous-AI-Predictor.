@@ -1,6 +1,6 @@
 {
-  "run_id": "20261218T171359Z",
-  "collected_at": "2026-12-18T17:14:59+00:00",
+  "run_id": "20261218T212909Z",
+  "collected_at": "2026-12-18T21:30:10+00:00",
   "signal_id": "fred_cre_delinquency_all_banks",
   "domain": "banking_cre",
   "source_name": "FRED commercial real estate delinquency rate",
