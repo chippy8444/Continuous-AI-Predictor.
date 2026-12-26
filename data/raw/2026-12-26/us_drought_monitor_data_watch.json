@@ -1,6 +1,6 @@
 {
-  "run_id": "20261226T121452Z",
-  "collected_at": "2026-12-26T12:16:09+00:00",
+  "run_id": "20261226T211620Z",
+  "collected_at": "2026-12-26T21:17:36+00:00",
   "signal_id": "us_drought_monitor_data_watch",
   "domain": "water",
   "source_name": "U.S. Drought Monitor data download watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 36,
-  "source_digest": "8be12e12e302e5e746faae1a0fac599796edf7f885c49ea89fa32c3cd59cada8",
+  "source_digest": "0c9f9a8dd34e50a3947ada8251a09588cf3d7d20e36dca81b104db899e4b9ed6",
   "evidence_excerpt": "Data Download | U.S. Drought Monitor --> Due to technical difficulties, some maps in PNG format did not render correctly. These maps are being reprocessed and will be updated later today. We apologize ",
   "negative_space": false,
   "error": null
