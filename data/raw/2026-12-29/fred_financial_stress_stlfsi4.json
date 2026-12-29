@@ -1,6 +1,6 @@
 {
-  "run_id": "20261229T142216Z",
-  "collected_at": "2026-12-29T14:22:47+00:00",
+  "run_id": "20261229T225822Z",
+  "collected_at": "2026-12-29T22:58:52+00:00",
   "signal_id": "fred_financial_stress_stlfsi4",
   "domain": "banking_cre",
   "source_name": "FRED St. Louis Fed Financial Stress Index",
