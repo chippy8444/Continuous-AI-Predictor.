@@ -1,6 +1,6 @@
 {
-  "run_id": "20261230T043222Z",
-  "collected_at": "2026-12-30T04:33:56+00:00",
+  "run_id": "20261230T133014Z",
+  "collected_at": "2026-12-30T13:32:05+00:00",
   "signal_id": "usgs_mineral_commodity_summaries_watch",
   "domain": "critical_minerals",
   "source_name": "USGS mineral commodity summaries watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 0,
-  "source_digest": "5bb07372b08580d9aedcb9a940e71b24410fa1b7e1856d75ab56b91645063e4a",
+  "source_digest": "97e85abb83b193d7c5ef86bebc6f08bd49c711a04b0e669afd5df1f1fe5b7bcc",
   "evidence_excerpt": "Mineral Commodity Summaries | U.S. Geological Survey Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in th",
   "negative_space": false,
   "error": null

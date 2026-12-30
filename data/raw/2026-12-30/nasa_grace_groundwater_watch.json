@@ -1,6 +1,6 @@
 {
-  "run_id": "20261230T043222Z",
-  "collected_at": "2026-12-30T04:33:39+00:00",
+  "run_id": "20261230T133014Z",
+  "collected_at": "2026-12-30T13:31:37+00:00",
   "signal_id": "nasa_grace_groundwater_watch",
   "domain": "water",
   "source_name": "NASA GRACE groundwater watch",
@@ -17,7 +17,7 @@
   "trend": null,
   "trend_window": null,
   "keyword_hits": 40,
-  "source_digest": "539891b75a5576529787dc0d1f2a44b8cc4026dd4bde6ce7d51b611e02d176b2",
+  "source_digest": "ec0465d280be9f6a259ce454cffa41b40ea89a10b4c13fd9dc8392acc59a4a2c",
   "evidence_excerpt": ": GRACE and GRACE-FO are used by California's Department of Water Resources for Groundwater Management Information GRACE and GRACE-FO observations are now addressing the crucial need for sustainable groundwater management practices to ensure water resiliency a",
   "negative_space": false,
   "error": null
